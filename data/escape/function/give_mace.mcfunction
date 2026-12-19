@@ -1,0 +1,1 @@
+give @s mace[item_name={text:"Voltage",color:"yellow",italic:false},custom_data={lightning_mace:1b},unbreakable={},enchantments={"minecraft:density":10,"minecraft:unbreaking":5,"minecraft:mending":1,"minecraft:wind_burst":2}]

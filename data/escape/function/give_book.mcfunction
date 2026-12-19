@@ -1,0 +1,1 @@
+give @s paper[item_model="minecraft:knowledge_book",item_name={text:"The Exploit",color:"green",italic:false},custom_data={exploit_book:1b},consumable={consume_seconds:3600,animation:"none"},max_stack_size=1]

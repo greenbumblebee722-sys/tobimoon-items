@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "mainhand": {
+                  "components": { "minecraft:custom_data": { "lightning_mace": true } }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": { "function": "escape:mace_hit" }
+}

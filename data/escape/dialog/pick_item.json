@@ -1,0 +1,295 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "The Exploit",
+    "color": "green"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Type an item, pick enchantments, trim, name and amount."
+  },
+  "can_close_with_escape": true,
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "item",
+      "label": "Item",
+      "width": 300,
+      "max_length": 64
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "amount",
+      "label": "Amount",
+      "width": 300,
+      "start": 1,
+      "end": 64,
+      "initial": 64,
+      "step": 1
+    },
+    {
+      "type": "minecraft:text",
+      "key": "name",
+      "label": "Rename (blank = keep)",
+      "width": 300,
+      "max_length": 64
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "color",
+      "label": "Name color",
+      "width": 300,
+      "options": [
+        {
+          "id": "white",
+          "display": {
+            "text": "White",
+            "color": "white"
+          },
+          "initial": true
+        },
+        {
+          "id": "red",
+          "display": {
+            "text": "Red",
+            "color": "red"
+          }
+        },
+        {
+          "id": "gold",
+          "display": {
+            "text": "Gold",
+            "color": "gold"
+          }
+        },
+        {
+          "id": "yellow",
+          "display": {
+            "text": "Yellow",
+            "color": "yellow"
+          }
+        },
+        {
+          "id": "green",
+          "display": {
+            "text": "Green",
+            "color": "green"
+          }
+        },
+        {
+          "id": "aqua",
+          "display": {
+            "text": "Aqua",
+            "color": "aqua"
+          }
+        },
+        {
+          "id": "blue",
+          "display": {
+            "text": "Blue",
+            "color": "blue"
+          }
+        },
+        {
+          "id": "light_purple",
+          "display": {
+            "text": "Pink",
+            "color": "light_purple"
+          }
+        },
+        {
+          "id": "dark_purple",
+          "display": {
+            "text": "Purple",
+            "color": "dark_purple"
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "pattern",
+      "label": "Trim pattern (armor)",
+      "width": 300,
+      "options": [
+        {
+          "id": "!minecraft:trim,custom_data={m:",
+          "display": "None",
+          "initial": true
+        },
+        {
+          "id": "trim={pattern:\"minecraft:sentry\",material:",
+          "display": "Sentry"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:dune\",material:",
+          "display": "Dune"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:coast\",material:",
+          "display": "Coast"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:wild\",material:",
+          "display": "Wild"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:ward\",material:",
+          "display": "Ward"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:eye\",material:",
+          "display": "Eye"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:vex\",material:",
+          "display": "Vex"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:tide\",material:",
+          "display": "Tide"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:snout\",material:",
+          "display": "Snout"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:rib\",material:",
+          "display": "Rib"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:spire\",material:",
+          "display": "Spire"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:silence\",material:",
+          "display": "Silence"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:raiser\",material:",
+          "display": "Raiser"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:host\",material:",
+          "display": "Host"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:wayfinder\",material:",
+          "display": "Wayfinder"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:shaper\",material:",
+          "display": "Shaper"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:flow\",material:",
+          "display": "Flow"
+        },
+        {
+          "id": "trim={pattern:\"minecraft:bolt\",material:",
+          "display": "Bolt"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "material",
+      "label": "Trim material",
+      "width": 300,
+      "options": [
+        {
+          "id": "\"minecraft:quartz\"}",
+          "display": "Quartz",
+          "initial": true
+        },
+        {
+          "id": "\"minecraft:iron\"}",
+          "display": "Iron"
+        },
+        {
+          "id": "\"minecraft:netherite\"}",
+          "display": "Netherite"
+        },
+        {
+          "id": "\"minecraft:redstone\"}",
+          "display": "Redstone"
+        },
+        {
+          "id": "\"minecraft:copper\"}",
+          "display": "Copper"
+        },
+        {
+          "id": "\"minecraft:gold\"}",
+          "display": "Gold"
+        },
+        {
+          "id": "\"minecraft:emerald\"}",
+          "display": "Emerald"
+        },
+        {
+          "id": "\"minecraft:diamond\"}",
+          "display": "Diamond"
+        },
+        {
+          "id": "\"minecraft:lapis\"}",
+          "display": "Lapis"
+        },
+        {
+          "id": "\"minecraft:amethyst\"}",
+          "display": "Amethyst"
+        },
+        {
+          "id": "\"minecraft:resin\"}",
+          "display": "Resin"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "sharp",
+      "label": "Sharpness",
+      "on_true": "\"minecraft:sharpness\":10,",
+      "on_false": ""
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "prot",
+      "label": "Protection",
+      "on_true": "\"minecraft:protection\":10,",
+      "on_false": ""
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "eff",
+      "label": "Efficiency",
+      "on_true": "\"minecraft:efficiency\":10,",
+      "on_false": ""
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "unb",
+      "label": "Unbreaking",
+      "on_true": "\"minecraft:unbreaking\":10,",
+      "on_false": ""
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "mend",
+      "label": "Mending",
+      "on_true": "\"minecraft:mending\":1,",
+      "on_false": ""
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Give",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function escape:give {item:'$(item)',amount:'$(amount)',name:'$(name)',color:'$(color)',pattern:'$(pattern)',material:'$(material)',sharp:'$(sharp)',prot:'$(prot)',eff:'$(eff)',unb:'$(unb)',mend:'$(mend)'}"
+      }
+    }
+  ]
+}
